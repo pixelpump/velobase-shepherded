@@ -8,6 +8,10 @@ import { adminRouter } from "@/server/admin/routers";
 import { accountRouter } from "@/server/api/routers/account";
 import { notificationRouter } from "@/server/api/routers/notification";
 import { exampleRouter } from "@/modules/example/server/router";
+import { crewRouter } from "@/modules/crew/server/router";
+import { customerRouter } from "@/modules/customer/server/router";
+import { jobRouter } from "@/modules/job/server/router";
+import { scheduleRouter } from "@/modules/schedule/server/router";
 import { agentRouter } from "@/server/api/routers/agent";
 import { userAgentRouter } from "@/server/api/routers/user-agent";
 import { conversationRouter } from "@/server/api/routers/conversation";
@@ -52,6 +56,12 @@ export const appRouter = createTRPCRouter({
 
   // Telegram module
   telegram: telegramRouter,
+
+  // Landscaping Business Module
+  crew: crewRouter,
+  customer: customerRouter,
+  job: jobRouter,
+  schedule: scheduleRouter,
 });
 
 export type AppRouter = typeof appRouter;
